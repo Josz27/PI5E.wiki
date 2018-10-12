@@ -16,6 +16,7 @@ Es de vital importancia implementar estrategias encaminadas a re-valorar y reori
 
 ***
                                                    PLANEACIÓN
+***
 
 Se realizó bastante planeación, desde realización de diagramas UML como el siguiente: !https://user-images.githubusercontent.com/36236045/46896413-89364a00-ce42-11e8-9b90-a54c5d7cc9e9.png!
 Así como un diagrama de red:
