@@ -10,7 +10,7 @@ Es de vital importancia implementar estrategias encaminadas a re-valorar y reori
 
 
 ### Planeación
-Se realizó bastante planeación, desde realización de diagramas UML como el siguiente: ![Diagrama UML](https://imgur.com/a/mgYr7Yp), obtención de ruta crítica del proyecto : ![Ruta crítica](http://prntscr.com/l5gshx), hasta la declaración de la cédula del proyecto.
+Se realizó bastante planeación, desde realización de diagramas UML como el siguiente: ![Diagrama UML](https://user-images.githubusercontent.com/36236045/46896413-89364a00-ce42-11e8-9b90-a54c5d7cc9e9.png), diagramas de red:![Diagrama de red](https://user-images.githubusercontent.com/36236045/46896451-b4b93480-ce42-11e8-90e3-1d37595984f8.png) y posteriormente obtención de ruta crítica del proyecto : ![Ruta crítica](https://user-images.githubusercontent.com/36236045/46896451-b4b93480-ce42-11e8-90e3-1d37595984f8.png),  hasta la declaración de la cédula del proyecto:
 
 
 ## Criterios de Éxito
